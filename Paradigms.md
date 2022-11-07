@@ -4,7 +4,6 @@
 ```
 Task Create(ITaskValidator validator, ...)
 ```
-**Pros**
 
 1. Easier to unit test
 2. Can change validators at runtime
